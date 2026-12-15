@@ -55,4 +55,61 @@ Preferred Qualifications
         § Data analysis
         § Automation
 
-    
+    To do:
+        * Personal project/s
+        * Research
+        * Cybersecurity competitions
+        * Professional organizations
+        * Certifications
+        * Indipendent learning initiatives
+
+    Interests:
+        ç Consulting
+        ç Enterprise risk management
+        ç Intersection of cybersecurity and business strategy
+
+Key responsability after solo-learning
+
+    ° Support client-facing cybersecurity consulting engagements
+    ° Cyber risk assessments
+    ° Zero trust advisoryi
+    ° AI security assessments
+    ° Security operations maturity assesments
+    ° Incident response readiness exercises
+    ° Development and understanding of how enterprise cybersecurity programs work
+    ° Document reviews
+    ° Technical assesments
+    ° Data-driven analysis
+    ° Identifying cybersecurity risks
+    ° Control deficiencies
+    ° Architectural weaknesses
+    ° Hands-on exposure to industy-leading cybersecurity tecnologies
+    ° Hands-on technical assessment methodologies accross different areas
+    ° Idendity security
+    ° Cloud security
+    ° Attack surface management
+    ° Endpoint security
+    ° AI security
+    ° Security operations
+    ° Learning to apply industy-recognized cybersecurity frameworks and standards
+    ° Evaluation of organizationa security capabilities and maturity
+    ° Assist in developing client-facing deliverables
+    ° Technical findigs
+    ° Executive-level reporting
+    ° Risk-based recommendations
+    ° Strategic cybersecurity roadmaps
+    ° Developing core consulting competencies
+    ° Developing analytical problem-solving
+    ° Stakeholder communication
+    ° Technical writing
+    ° Executive presentation
+    ° Engagement Management
+    ° Condact research into emerging cybersecurity threats, technologies and industry trends
+    ° Leading preactices to support the continuous evolution of Unit 42
+    ° Advisory methodologies and service offerings 
+    ° Collaboration with an assigned mentor and supervisor
+    ° Establish Professional development objectives
+    ° Receive ongoing feedback
+    ° Build foundational cybersecurity consulting competencies
+    ° Summer-long capstone project with relevant cybersecurity or consulting challenge
+    ° Present findings and recommendations to Unit 42 leadership and practitioners
